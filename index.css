@@ -357,8 +357,8 @@ body{
 
     .mascot{
         position:fixed;
-        right:10px;
-        bottom:10px;
+        top:10px;
+        left:10px;
 
         z-index:999;
 
@@ -366,7 +366,7 @@ body{
     }
 
     .mascot img{
-        width:120px;
+        width:90px;
         height:auto;
 
         filter:
