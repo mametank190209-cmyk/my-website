@@ -350,4 +350,26 @@ body{
         opacity: 0.2; /* 透明度 */
         z-index: -1;
     }
+
+   /* =========================
+   マスコット
+   ========================= */
+
+    .mascot{
+        position:fixed;
+        right:10px;
+        bottom:10px;
+
+        z-index:999;
+
+        pointer-events:none;
+    }
+
+    .mascot img{
+        width:120px;
+        height:auto;
+
+        filter:
+            drop-shadow(0 4px 10px rgba(0,0,0,.4));
+    }
 }
